@@ -11,7 +11,7 @@ def manhattan(a, b):
     distance = abs(d_x) + abs(d_y)
     return distance
     """
-    return minkowski
+    return minkowski(a, b , 1)
 
 def euclidean(a, b):
     """
